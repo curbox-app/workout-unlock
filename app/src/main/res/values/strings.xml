@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Workout Unlock</string>
+    <string name="check_label">Workout to unlock</string>
+    <string name="practice_label">Practice workout</string>
+</resources>

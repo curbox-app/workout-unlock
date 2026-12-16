@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="concrete">#FFE7E8E3</color>
+    <color name="rubber">#FF22262B</color>
+    <color name="rubber_deep">#FF181A1D</color>
+    <color name="chalk">#FFF8F8F5</color>
+    <color name="led">#FFFF4122</color>
+</resources>
